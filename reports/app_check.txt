@@ -1,0 +1,11 @@
+StationWatch v0002 starting at http://127.0.0.1:7860
+
+Example station
+Hour=8, weekday=1, temp_c=14, rain_mm=0, capacity=19, bikes_now=3, event_nearby=0, minutes_since_restock=360
+78.4% chance of running empty in the next hour. Warning: check this station.
+
+Same station with hour=30
+Hour must be between 5 and 22.
+
+Startup with MODEL_VERSION=v9999
+StationWatch: Model version v9999 is unavailable. Available: v0001, v0002.
