@@ -49,7 +49,9 @@ def create_app(model, metadata):
         inputs=[gr.Number(label=label) for label, *_ in FIELDS],
         outputs=gr.Textbox(label="Next-hour estimate"),
         title="StationWatch",
-        description=f"Using model {metadata['version']}. Enter the current station conditions.",
+        description=(
+            f"Using model {metadata['version']}. Enter the current station conditions."
+        ),
         api_name="predict",
         analytics_enabled=False,
     )
