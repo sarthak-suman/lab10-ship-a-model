@@ -1,0 +1,61 @@
+{
+  "fingerprint": "711ef4776f1f0585acb6e98044e2f826d136f63fbdaf37ce5582afb1eb31b37a",
+  "split_seed": 42,
+  "commit": "80a6ca7ede235e5669af3b70028229cf885e549a",
+  "baseline": {
+    "average_precision": 0.25166666666666665,
+    "accuracy": 0.7483333333333333,
+    "precision": 0.0,
+    "recall": 0.0,
+    "tn": 898,
+    "fp": 0,
+    "fn": 302,
+    "tp": 0
+  },
+  "settings": {
+    "seed": 42,
+    "model_type": "logistic",
+    "logistic_c": 0.1,
+    "forest_depth": 6,
+    "threshold": 0.5,
+    "runs_dir": "runs",
+    "versions_dir": "registry"
+  },
+  "validation": {
+    "average_precision": 0.7623915881028591,
+    "accuracy": 0.835,
+    "precision": 0.7113821138211383,
+    "recall": 0.5794701986754967,
+    "tn": 827,
+    "fp": 71,
+    "fn": 127,
+    "tp": 175
+  },
+  "validation_by_seed": {
+    "42": 0.7623915881028591,
+    "43": 0.7623915881028591,
+    "44": 0.7623915881028591
+  },
+  "test": {
+    "average_precision": 0.8020812126322147,
+    "accuracy": 0.855,
+    "precision": 0.7666666666666667,
+    "recall": 0.609271523178808,
+    "tn": 842,
+    "fp": 56,
+    "fn": 118,
+    "tp": 184
+  },
+  "library_versions": {
+    "numpy": "2.3.5",
+    "pandas": "2.2.3",
+    "scikit-learn": "1.8.0",
+    "scipy": "1.17.0",
+    "joblib": "1.5.3",
+    "PyYAML": "6.0.3",
+    "gradio": "6.33.0",
+    "python": "3.12.16"
+  },
+  "model_sha256": "e6b36c59eb3ae1c7b9db462490b104c95c6df239fcc21c902f99f28a1c19baa3",
+  "version": "v0002"
+}

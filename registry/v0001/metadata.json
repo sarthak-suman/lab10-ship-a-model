@@ -1,0 +1,46 @@
+{
+  "fingerprint": "711ef4776f1f0585acb6e98044e2f826d136f63fbdaf37ce5582afb1eb31b37a",
+  "split_seed": 42,
+  "commit": "80a6ca7ede235e5669af3b70028229cf885e549a",
+  "baseline": {
+    "average_precision": 0.25166666666666665,
+    "accuracy": 0.7483333333333333,
+    "precision": 0.0,
+    "recall": 0.0,
+    "tn": 898,
+    "fp": 0,
+    "fn": 302,
+    "tp": 0
+  },
+  "settings": {
+    "seed": 42,
+    "model_type": "forest",
+    "logistic_c": 1.0,
+    "forest_depth": 6,
+    "threshold": 0.5,
+    "runs_dir": "runs",
+    "versions_dir": "registry"
+  },
+  "validation": {
+    "average_precision": 0.7380137652871205,
+    "accuracy": 0.8441666666666666,
+    "precision": 0.7366255144032922,
+    "recall": 0.5927152317880795,
+    "tn": 834,
+    "fp": 64,
+    "fn": 123,
+    "tp": 179
+  },
+  "library_versions": {
+    "numpy": "2.3.5",
+    "pandas": "2.2.3",
+    "scikit-learn": "1.8.0",
+    "scipy": "1.17.0",
+    "joblib": "1.5.3",
+    "PyYAML": "6.0.3",
+    "gradio": "6.33.0",
+    "python": "3.12.16"
+  },
+  "model_sha256": "0a655652f0e6537d6a6ca7b17d1a3d05d2ca280a7e0159c703bca47ec665dafb",
+  "version": "v0001"
+}
