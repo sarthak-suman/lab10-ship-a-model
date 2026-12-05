@@ -1,0 +1,6 @@
+seed: 42
+model_type: logistic
+logistic_c: 1.0
+threshold: 0.5
+runs_dir: runs
+versions_dir: registry
