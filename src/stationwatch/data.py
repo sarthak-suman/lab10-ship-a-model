@@ -1,7 +1,8 @@
 from hashlib import sha256
 
-from bike_data import TARGET, make_station_hours
 from sklearn.model_selection import train_test_split
+
+from bike_data import TARGET, make_station_hours
 
 
 def split_data(seed):

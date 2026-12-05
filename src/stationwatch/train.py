@@ -1,4 +1,3 @@
-from bike_data import FEATURES, TARGET
 from sklearn.dummy import DummyClassifier
 from sklearn.ensemble import RandomForestClassifier
 from sklearn.linear_model import LogisticRegression
@@ -11,6 +10,8 @@ from sklearn.metrics import (
 )
 from sklearn.pipeline import make_pipeline
 from sklearn.preprocessing import StandardScaler
+
+from bike_data import FEATURES, TARGET
 
 
 def fit_model(rows, config, baseline=False):
